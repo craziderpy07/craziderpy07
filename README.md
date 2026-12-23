@@ -12,7 +12,4 @@ CS @ CSUF | Aspiring SWE | Full-Stack • AI/ML • Cloud • DevOps | Seeking S
 ![](https://streak-stats.demolab.com/?user=craziderpy07&theme=rose&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=craziderpy07&theme=rose&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
----
-[![](https://komarev.com/ghpvc/?username=craziderpy07&icon=2&color=5)](https://visitcount.itsvg.in)
-
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
